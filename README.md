@@ -36,6 +36,14 @@
 - **[swift-format-style](https://github.com/n0an/Swift-FormatStyle-Agent-Skill)** - Modern Swift `FormatStyle` / `.formatted()` APIs
 - **[git-codebase-preflight](https://github.com/n0an/git-codebase-preflight-skill)** - Audits a repo through git history before reading source
 
+### Claude Code Mods
+
+- **[mods](https://github.com/n0an/mods)** - Collection of Claude Code mods: panes, buttons, and commands inside Claude Code itself. Install via `/plugin marketplace add n0an/mods`
+- **[pin](https://github.com/n0an/pin)** - Pins a long reply into a side pane, cut into items; one click puts an item into the prompt
+- **[park](https://github.com/n0an/park)** - Parks a thought mid-session without derailing the agent; click it back into the prompt later
+- **[quote-reply](https://github.com/n0an/quote-reply)** - Select part of an answer and quote it into your prompt
+- **[last-active](https://github.com/n0an/last-active)** - Shows the date and time of the session's last message under the prompt
+
 ### Also shipping
 
 - ✍️ **[Benescript](https://benescript.app)** - AI writing assistant for Mac - grammar, translate, rephrase selected text. Apple Foundation Models, MLX, and 20+ cloud providers
